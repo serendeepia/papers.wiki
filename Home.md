@@ -7,7 +7,7 @@
 * [Generative Models (Autoencoders, GANs, etc)](/serendeepia/papers/wiki/Generative-Models)
 * [Miscelanea](/serendeepia/papers/wiki/Miscelanea)
 
-[Datasets](/serendeepia/papers/wiki/Datasets)
+**[Datasets](/serendeepia/papers/wiki/Datasets)**
 
 ### Curated lists
 

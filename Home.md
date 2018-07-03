@@ -9,7 +9,7 @@ Main categories:
 How to add a paper:
 
 1. Check in which category the paper fits
-2. Check in which subcategory the paper fits (create a new one if needed)
+2. Check in which subcategory the paper fits (create a new one if needed and add it to the sidebar)
 3. Add the title, link, the month and year it was published and the contribution of the paper. Papers should be sorted by more recent first in each category. Example:
 
 ## Category:

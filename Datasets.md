@@ -1,3 +1,10 @@
+## Curated lists
+
+**[50 Best Free Datasets for Machine Learning](https://gengo.ai/articles/the-50-best-free-datasets-for-machine-learning/)**
+
+**[OpenDataSoft](https://www.opendatasoft.com/a-comprehensive-list-of-all-open-data-portals-around-the-world/)**  
+list of 2600+ Open Data portals around the world
+
 ## Images
 
 **[SCUT-FBP5500 Dataset](https://github.com/HCIILAB/SCUT-FBP5500-Database-Release)** _(Jan 2018)_  
@@ -17,6 +24,9 @@
 **[General Language Understanding Evaluation (GLUE)](https://gluebenchmark.com/)** _(Apr 2018)_  
 Nine sentence- or sentence-pair language understanding tasks built on established existing datasets
 
+**[Dataset for generating TL;DR](https://zenodo.org/record/1168855)** _(Feb 2018)_  
+3M posts from the Reddit corpus (the content and summary), suitable for abstractive summarization. An average length of 211 words for content, and 25 words for the summary.
+
 **[Full Reddit Submission Corpus now available (2006 thru August 2015)](https://www.reddit.com/r/datasets/comments/3mg812/full_reddit_submission_corpus_now_available_2006/)** _(2016)_   
 200 million submission objects with score data, author, title, self_text, media tags and all other attributes available via the Reddit API
 
@@ -34,9 +44,4 @@ _empty_
 
 **[Sussex-Huawei Locomotion Dataset](http://www.shl-dataset.org/dataset/)** _(Jun 2018)_
 300 hours of 8 different activities
-
-## Curated lists
-
-**[OpenDataSoft](https://www.opendatasoft.com/a-comprehensive-list-of-all-open-data-portals-around-the-world/)**  
-list of 2600+ Open Data portals around the world
 

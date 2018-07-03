@@ -4,7 +4,8 @@ _empty_
 
 ## GANs Generative Adversarial Networks (basic research domain independent)
 
-_empty_
+**[InfoGAN: Interpretable Representation Learning by Information Maximizing Generative Adversarial Nets](https://arxiv.org/pdf/1606.03657.pdf)** _(Jun 2016)_  
+Generative adversarial network that also maximizes the mutual information between a small subset of the latent variables and the observation.
 
 ## Image
 

@@ -1,5 +1,8 @@
 ## Images
 
+**[SCUT-FBP5500 Dataset](https://github.com/HCIILAB/SCUT-FBP5500-Database-Release)** _(Jan 2018)_  
+5500 frontal faces with diverse properties (male/female, Asian/Caucasian, ages) and diverse labels (facial landmarks, beauty scores in 5 scales, beauty score distribution)
+
 **[OpenImages](https://storage.googleapis.com/openimages/web/index.html)** _(2017)_  
 80M Images (creative commons license), 4764 trainable classes, 600 trainable classes with bounding boxes
 

@@ -10,12 +10,12 @@ How to add a paper:
 
 1. Check in which category the paper fits
 2. Check in which subcategory the paper fits (create a new one if needed)
-3. Add the title, link, the month and year it was published and abstract of the paper. Papers should be sorted by more recent first in each category. Example:
+3. Add the title, link, the month and year it was published and the contribution of the paper. Papers should be sorted by more recent first in each category. Example:
 
 ## Category:
 
 **[Title of the paper](/serendeepia/papers/wiki)** _(Jun 2018)_  
-A couple of lines describing the main insight of the paper
+A couple of lines describing the main contribution of the paper. Do not copy the abstract or write more than 2 lines in order to keep the wiki tidy.
 
 **[Title of the paper](/serendeepia/papers/wiki)** _(Jan 2018)_  
-A couple of lines describing the main insight of the paper
+A couple of lines describing the main contribution of the paper. Do not copy the abstract or write more than 2 lines in order to keep the wiki tidy.

@@ -48,6 +48,6 @@ _empty_
 
 ## Miscelanea
 
-**[Sussex-Huawei Locomotion Dataset](http://www.shl-dataset.org/dataset/)** _(Jun 2018)_
+**[Sussex-Huawei Locomotion Dataset](http://www.shl-dataset.org/dataset/)** _(Jun 2018)_  
 300 hours of 8 different activities
 

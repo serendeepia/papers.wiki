@@ -4,14 +4,21 @@
 80M Images (creative commons license), 4764 trainable classes, 600 trainable classes with bounding boxes
 
 **[Large-scale Fashion (DeepFashion) Database](http://mmlab.ie.cuhk.edu.hk/projects/DeepFashion.html)** _(2016)_   
-800k fashion images (propietary), 50 categories, 1000 descriptive attributes
+800k fashion images, 50 categories, 1000 descriptive attributes
 
 **[CelebFaces Attributes Dataset (CelebA)](http://mmlab.ie.cuhk.edu.hk/projects/CelebA.html)** _(2015)_   
-200k face images (propietary), 5 landmark locations, 40 binary attributes
+200k face images, 5 landmark locations, 40 binary attributes
 
 ## Text
 
-_empty_
+**[General Language Understanding Evaluation (GLUE)](https://gluebenchmark.com/)** _(Apr 2018)_
+Nine sentence- or sentence-pair language understanding tasks built on established existing datasets
+
+**[Full Reddit Submission Corpus now available (2006 thru August 2015)](https://www.reddit.com/r/datasets/comments/3mg812/full_reddit_submission_corpus_now_available_2006/)** _(2016)_  
+200 million submission objects with score data, author, title, self_text, media tags and all other attributes available via the Reddit API
+
+**[Reddit comments](https://www.reddit.com/r/datasets/comments/3bxlg7/i_have_every_publicly_available_reddit_comment/)** _(Jul 2015)_  
+1.7 billion JSON objects complete with the comment, score, author, subreddit, position in comment tree and other fields that are available through Reddit's API
 
 ## Audio
 
@@ -19,5 +26,11 @@ _empty_
 
 ## Miscelanea
 
-_empty_
+**[Sussex-Huawei Locomotion Dataset](http://www.shl-dataset.org/dataset/)** _(Jun 2018)_
+300 hours of 8 different activities
+
+## Curated lists
+
+**[OpenDataSoft](https://www.opendatasoft.com/a-comprehensive-list-of-all-open-data-portals-around-the-world/)
+list of 2600+ Open Data portals around the world
 

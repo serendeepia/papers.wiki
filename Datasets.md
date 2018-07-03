@@ -14,16 +14,16 @@
 
 ## Text
 
-**[General Language Understanding Evaluation (GLUE)](https://gluebenchmark.com/)** _(Apr 2018)_
+**[General Language Understanding Evaluation (GLUE)](https://gluebenchmark.com/)** _(Apr 2018)_  
 Nine sentence- or sentence-pair language understanding tasks built on established existing datasets
 
-**[Full Reddit Submission Corpus now available (2006 thru August 2015)](https://www.reddit.com/r/datasets/comments/3mg812/full_reddit_submission_corpus_now_available_2006/)** _(2016)_  
+**[Full Reddit Submission Corpus now available (2006 thru August 2015)](https://www.reddit.com/r/datasets/comments/3mg812/full_reddit_submission_corpus_now_available_2006/)** _(2016)_   
 200 million submission objects with score data, author, title, self_text, media tags and all other attributes available via the Reddit API
 
 **[Reddit comments](https://www.reddit.com/r/datasets/comments/3bxlg7/i_have_every_publicly_available_reddit_comment/)** _(Jul 2015)_  
 1.7 billion JSON objects complete with the comment, score, author, subreddit, position in comment tree and other fields that are available through Reddit's API
 
-**[The Stanford Sentiment Treebank](https://nlp.stanford.edu/sentiment/index.html)** _(2013)_
+**[The Stanford Sentiment Treebank](https://nlp.stanford.edu/sentiment/index.html)** _(2013)_  
 sentiment labels for 215,154 phrases in the parse trees of 11,855 sentences
 
 ## Audio

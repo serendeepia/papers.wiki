@@ -37,6 +37,6 @@ _empty_
 
 ## Curated lists
 
-**[OpenDataSoft](https://www.opendatasoft.com/a-comprehensive-list-of-all-open-data-portals-around-the-world/)
+**[OpenDataSoft](https://www.opendatasoft.com/a-comprehensive-list-of-all-open-data-portals-around-the-world/)**  
 list of 2600+ Open Data portals around the world
 

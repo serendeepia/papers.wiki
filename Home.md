@@ -14,7 +14,7 @@
 * [Awesome - Most Cited Deep Learning Papers](https://github.com/terryum/awesome-deep-learning-papers)
 * [Awesome Deep Vision](https://github.com/kjw0612/awesome-deep-vision)
 
-### How to add a paper:
+### How to add a paper / dataset:
 
 1. Check in which category the paper fits
 2. Check in which subcategory the paper fits (create a new one if needed)

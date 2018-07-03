@@ -1,5 +1,5 @@
 * [Image](/serendeepia/papers/wiki/Image)
 * [Text](/serendeepia/papers/wiki/Text)
 * [Audio](/serendeepia/papers/wiki/Audio)
-* [Reinforcement Learning](/serendeepia/papers/wiki/Reinforcement Learning)
+* [Reinforcement Learning](/serendeepia/papers/wiki/Reinforcement-Learning)
 * [Miscelanea](/serendeepia/papers/wiki/Miscelanea)

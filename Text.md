@@ -1,1 +1,2 @@
-_empty_
+**[A Deep Reinforced Model for Abstractive Summarization](https://arxiv.org/pdf/1705.04304)** _(May 2017)_  
+Model with a novel intra-attention that attends over the input and continuously generated output separately, and a new training method that combines standard supervised word prediction and reinforcement learning.

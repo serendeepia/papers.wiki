@@ -14,8 +14,8 @@ How to add a paper:
 
 ## Category:
 
-**[Title of the paper](/serendeepia/papers/wiki)**  Jun 2018
-_A couple of lines describing the main insight of the paper_
+**[Title of the paper](/serendeepia/papers/wiki)** _(Jun 2018)_  
+A couple of lines describing the main insight of the paper
 
-**[Title of the paper](/serendeepia/papers/wiki)**  Jan 2018
-_A couple of lines describing the main insight of the paper_
+**[Title of the paper](/serendeepia/papers/wiki)** _(Jan 2018)_  
+A couple of lines describing the main insight of the paper

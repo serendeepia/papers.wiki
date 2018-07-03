@@ -1,5 +1,8 @@
 ## Curated lists
 
+**[Awesome Public Datasets](https://github.com/awesomedata/awesome-public-datasets)**
+This list of a topic-centric public data sources in high quality. They are collected and tidied from blogs, answers, and user responses.
+
 **[50 Best Free Datasets for Machine Learning](https://gengo.ai/articles/the-50-best-free-datasets-for-machine-learning/)**
 
 **[OpenDataSoft](https://www.opendatasoft.com/a-comprehensive-list-of-all-open-data-portals-around-the-world/)**  

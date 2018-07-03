@@ -20,6 +20,9 @@ Nine sentence- or sentence-pair language understanding tasks built on establishe
 **[Reddit comments](https://www.reddit.com/r/datasets/comments/3bxlg7/i_have_every_publicly_available_reddit_comment/)** _(Jul 2015)_  
 1.7 billion JSON objects complete with the comment, score, author, subreddit, position in comment tree and other fields that are available through Reddit's API
 
+**[The Stanford Sentiment Treebank](https://nlp.stanford.edu/sentiment/index.html)** _(2013)_
+sentiment labels for 215,154 phrases in the parse trees of 11,855 sentences
+
 ## Audio
 
 _empty_

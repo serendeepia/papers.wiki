@@ -4,6 +4,9 @@ _empty_
 
 ## GANs Generative Adversarial Networks (basic research domain independent)
 
+**[Self-Attention Generative Adversarial Networks](https://arxiv.org/pdf/1805.08318.pdf)** _(May 2018)_  
+Added self-attention to the GAN in order to create more realistic images. Attention helps to keep spatial contextual information and avoid things like dogs with 2 heads of 8 legs.
+
 **[MINE: Mutual Information Neural Estimation](https://arxiv.org/pdf/1801.04062)** _(Jan 2018)_   
 Added a new loss term based on KL divergence between the latent variables of the generator and the output of a statistic network which inputs are the generated distribution (they use the discriminator network for this).
 

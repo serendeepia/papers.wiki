@@ -1,6 +1,9 @@
 **[Relational recurrent neural networks](https://arxiv.org/pdf/1806.01822.pdf)** _(Jun 2018)_  
 Added a memory module with multi-head attention to improve in tasks that require higher understanding of the relations between steps. Applied to RL and language modeling.
 
+**[Large scale distributed neural network training through online distillation](https://arxiv.org/pdf/1804.03235v1.pdf)** _(Apr 2018)_  
+Added as error the difference between the predictions of the current model and a stale model trained model in other dataset or a subsample of the dataset. Helps to speed up distributed training.
+
 **[Independently Recurrent Neural Network (IndRNN): Building A Longer and Deeper RNN](https://arxiv.org/pdf/1803.04831)** [[code](https://github.com/Sunnydreamrain/IndRNN_Theano_Lasagne)] _(Mar 2018)_  
 IndRNNs use an element-wise vector multiplication u * state meaning each neuron has a single recurrent weight connected to its last hidden state. Neurons in recurrent layers are independent from each other.
 

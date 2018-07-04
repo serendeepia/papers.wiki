@@ -2,7 +2,7 @@
 Added a memory module with multi-head attention to improve in tasks that require higher understanding of the relations between steps. Applied to RL and language modeling.
 
 **[Independently Recurrent Neural Network (IndRNN): Building A Longer and Deeper RNN](https://arxiv.org/pdf/1803.04831)** [[code](https://github.com/Sunnydreamrain/IndRNN_Theano_Lasagne)] _(Mar 2018)_  
-Neurons in recurrent layers are independent from each other. IndRNNs use an element-wise vector multiplication u * state meaning each neuron has a single recurrent weight connected to its last hidden state.
+IndRNNs use an element-wise vector multiplication u * state meaning each neuron has a single recurrent weight connected to its last hidden state. Neurons in recurrent layers are independent from each other.
 
 **[One Model To Learn Them All](https://arxiv.org/pdf/1706.05137.pdf)** _(Jun 2017)_    
 Single model is trained concurrently on ImageNet, multiple translation tasks, image captioning (COCO dataset), a speech recognition corpus, and an English parsing task

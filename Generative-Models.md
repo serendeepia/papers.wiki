@@ -21,6 +21,9 @@ Generative adversarial network that also maximizes the mutual information betwee
 **[Progressive Growing of GANs for Improved Quality, Stability, and Variation](https://arxiv.org/pdf/1710.10196.pdf)** [[code](https://github.com/tkarras/progressive_growing_of_gans)] _(Apr 2018)_  
 The key idea is to grow both the generator and discriminator progressively: starting from a low resolution, we add new layers that model increasingly fine details as training progresses. This both speeds the training up and greatly stabilizes it. CelebA dataset
 
+**[StarGAN: Unified Generative Adversarial Networks for Multi-Domain Image-to-Image Translation]()** [[code](https://github.com/taki0112/StarGAN-Tensorflow)] _(Nov 2017)_  
+Image to Image translation with variational inference to capture attributes. Used CelebA for facial attribute translation.
+
 ## Text
 
 _empty_

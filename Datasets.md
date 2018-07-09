@@ -57,3 +57,6 @@ _empty_
 **[Sussex-Huawei Locomotion Dataset](http://www.shl-dataset.org/dataset/)** _(Jun 2018)_  
 300 hours of 8 different activities
 
+**[OpenAI Gym](https://gym.openai.com/)** _(2016)_  
+Toolkit for developing and comparing reinforcement learning algorithms
+

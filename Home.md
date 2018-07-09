@@ -11,6 +11,7 @@
 
 ### Curated lists
 
+* [Tracking Progress in Natural Language Processing](https://github.com/sebastianruder/NLP-progress)
 * [Awesome - Most Cited Deep Learning Papers](https://github.com/terryum/awesome-deep-learning-papers)
 * [Deep Learning Papers by task](https://github.com/sbrugman/deep-learning-papers)
 * [Awesome Deep Vision](https://github.com/kjw0612/awesome-deep-vision)

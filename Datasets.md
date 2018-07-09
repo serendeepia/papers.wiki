@@ -36,6 +36,9 @@ Nine sentence- or sentence-pair language understanding tasks built on establishe
 **[Dataset for generating TL;DR](https://zenodo.org/record/1168855)** _(Feb 2018)_  
 3M posts from the Reddit corpus (the content and summary), suitable for abstractive summarization. An average length of 211 words for content, and 25 words for the summary.
 
+**[SentEval](https://github.com/facebookresearch/SentEval)** _(Dec 2017)_  
+Evaluation toolkit for sentence embeddings
+
 **[Full Reddit Submission Corpus now available (2006 thru August 2015)](https://www.reddit.com/r/datasets/comments/3mg812/full_reddit_submission_corpus_now_available_2006/)** _(2016)_   
 200 million submission objects with score data, author, title, self_text, media tags and all other attributes available via the Reddit API
 

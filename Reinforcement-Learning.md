@@ -3,3 +3,5 @@ Self-imitation learning improves actor-critic (A2C) agents to explore deeper.
 
 **[Imagination-Augmented Agents for Deep Reinforcement Learning](https://arxiv.org/pdf/1707.06203)** _(Feb 2018)_  
 Imagination-Augmented Agents (I2As) learns to interpret predictions from a learned environment model to construct implicit plans in arbitrary ways, by using the predictions as additional context in deep policy networks.
+
+**[Proximal Policy Optimization Algorithms](https://arxiv.org/pdf/1707.06347.pdf)** [[code](https://github.com/openai/baselines/tree/master/baselines/ppo2)] _(Jul 2017)_  

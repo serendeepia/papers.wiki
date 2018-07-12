@@ -18,6 +18,9 @@ Generative adversarial network that also maximizes the mutual information betwee
 
 ## Image
 
+**[Glow: Generative Flow with Invertible 1×1 Convolutions](https://d4mucfpksywv.cloudfront.net/research-covers/glow/paper/glow.pdf)** _(Jul 2018)_  
+Flow generative model (the decode is the inverse of the encoder, special ways to calculate the inverse of the matrix) of realistic images which uses invertible 1x1 convolutions and affine coupling layers.
+
 **[Progressive Growing of GANs for Improved Quality, Stability, and Variation](https://arxiv.org/pdf/1710.10196.pdf)** [[code](https://github.com/tkarras/progressive_growing_of_gans)] _(Apr 2018)_  
 The key idea is to grow both the generator and discriminator progressively: starting from a low resolution, we add new layers that model increasingly fine details as training progresses. This both speeds the training up and greatly stabilizes it. CelebA dataset
 

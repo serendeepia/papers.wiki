@@ -1,3 +1,6 @@
+**[Tracking Emerges by Colorizing Videos](https://arxiv.org/pdf/1806.09594.pdf)** _(Jul 2018)_  
+Unsupervised learning of colorizing videos make tracking of objects emerge as the network needs to learn to track object to paint them.
+
 **[AutoAugment: Learning Augmentation Policies from Data](https://arxiv.org/pdf/1805.09501.pdf)** _(May 2018)_  
 Method to learn augmentation techniques from the dataset.
 

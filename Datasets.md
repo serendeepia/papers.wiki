@@ -16,6 +16,9 @@ Curated list of Linguistic Resources for doing Spanish NLP & CL.
 
 ## Images
 
+**[DeepLesion](https://nihcc.app.box.com/v/DeepLesion)** _(Jul 2018)_  
+32.000 annotated lesions identified on CT images from 4.400 unique patients.
+
 **[SCUT-FBP5500 Dataset](https://github.com/HCIILAB/SCUT-FBP5500-Database-Release)** _(Jan 2018)_  
 5500 frontal faces with diverse properties (male/female, Asian/Caucasian, ages) and diverse labels (facial landmarks, beauty scores in 5 scales, beauty score distribution)
 

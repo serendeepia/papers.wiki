@@ -1,3 +1,6 @@
+**[DARTS: Differentiable Architecture Search](https://arxiv.org/pdf/1806.09055.pdf)** [[code](https://github.com/quark0/darts)] _(Jun 2018)_  
+Efficiently design high-performance convolutional architectures for image classification and recurrent architectures for language modeling based on continuous relaxation and gradient descent in the architecture space.
+
 **[Relational recurrent neural networks](https://arxiv.org/pdf/1806.01822.pdf)** _(Jun 2018)_  
 Added a memory module with multi-head attention to improve in tasks that require higher understanding of the relations between steps. Applied to RL and language modeling.
 

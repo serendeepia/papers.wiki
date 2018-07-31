@@ -7,11 +7,20 @@ _empty_
 **[Self-Attention Generative Adversarial Networks](https://arxiv.org/pdf/1805.08318.pdf)** _(May 2018)_  
 Added self-attention to the GAN in order to create more realistic images. Attention helps to keep spatial contextual information and avoid things like dogs with 2 heads of 8 legs.
 
+**[Primal-Dual Wasserstein GAN](https://arxiv.org/pdf/1805.09575.pdf)** _(May 2018)_  
+
+
+**[Training Generative Adversarial Networks via Primal-Dual Subgradient Methods: A Lagrangian Perspective on GAN](https://arxiv.org/pdf/1802.01765.pdf)** _(Feb 2018)_  
+
+
 **[Spectral Normalization for Generative Adversarial Networks](https://arxiv.org/pdf/1802.05957)** _(Feb 2018)_  
 New technique for weight normalization that helps to stabilize the training of the discriminator.
 
 **[MINE: Mutual Information Neural Estimation](https://arxiv.org/pdf/1801.04062)** _(Jan 2018)_   
 Added a new loss term based on KL divergence between the latent variables of the generator and the output of a statistic network which inputs are the generated distribution (they use the discriminator network for this).
+
+**[Wasserstein GAN](https://arxiv.org/pdf/1701.07875.pdf)** _(Jan 2017)_  
+Improved stability of learning in GANs by using the Wasserstein distance.
 
 **[InfoGAN: Interpretable Representation Learning by Information Maximizing Generative Adversarial Nets](https://arxiv.org/pdf/1606.03657.pdf)** _(Jun 2016)_  
 Generative adversarial network that also maximizes the mutual information between a small subset of the latent variables and the observation.

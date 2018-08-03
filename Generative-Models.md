@@ -8,10 +8,10 @@ _empty_
 Added self-attention to the GAN in order to create more realistic images. Attention helps to keep spatial contextual information and avoid things like dogs with 2 heads of 8 legs.
 
 **[Primal-Dual Wasserstein GAN](https://arxiv.org/pdf/1805.09575.pdf)** _(May 2018)_  
-
+WGAN that uses the primal formulation of the optimal transport problem in the Generator and the dual formulation in the discriminator.
 
 **[Training Generative Adversarial Networks via Primal-Dual Subgradient Methods: A Lagrangian Perspective on GAN](https://arxiv.org/pdf/1802.01765.pdf)** _(Feb 2018)_  
-
+They relate the minimax game of GANs to finding the saddle points of the Lagrangian function for a convex optimization problem.
 
 **[Spectral Normalization for Generative Adversarial Networks](https://arxiv.org/pdf/1802.05957)** _(Feb 2018)_  
 New technique for weight normalization that helps to stabilize the training of the discriminator.

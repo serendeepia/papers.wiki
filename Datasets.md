@@ -57,6 +57,9 @@ _empty_
 
 ## Miscelanea
 
+**[Academic torrents](http://academictorrents.com/)**  
+Torrents for different academic resources, including some datasets.
+
 **[Sussex-Huawei Locomotion Dataset](http://www.shl-dataset.org/dataset/)** _(Jun 2018)_  
 300 hours of 8 different activities
 

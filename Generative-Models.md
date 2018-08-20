@@ -1,7 +1,7 @@
 ## Autoencoders (basic research domain independent)
 
 **[beta-VAE: Learning Basic Visual Concepts with a Constrained Variational Framework](https://openreview.net/pdf?id=Sy2fzU9gl)** _(Apr 2017)_  
-Varational Autoencoder with an adjustable hyperparameter beta that balances latent channel capacity and independence constraints with reconstruction accuracy.
+Varational Autoencoder with an adjustable hyperparameter beta that balances latent channel capacity and independence constraints with reconstruction accuracy. It helps to disentangled the latent space.
 
 ## GANs Generative Adversarial Networks (basic research domain independent)
 

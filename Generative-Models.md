@@ -42,7 +42,8 @@ Image to Image translation with variational inference to capture attributes. Use
 
 ## Text
 
-_empty_
+**[Fake Sentence Detection as a Training Task for Sentence Encoding](https://arxiv.org/pdf/1808.03840.pdf)** _(Aug 2018)_  
+Using face sentences to improve the encoding of sentences.
 
 ## Audio
 

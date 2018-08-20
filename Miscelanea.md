@@ -1,5 +1,5 @@
 **[Dropout is a special case of the stochastic delta rule: faster and more accurate deep learning](https://arxiv.org/pdf/1808.03578.pdf)** [[code](https://github.com/noahfl/densenet-sdr/)] _(Aug 2018)_  
-The weights of the network are a normal distribution instead of a single value. It makes the ouputs of each neuron a bit noise. The variance is updated with the gradient rule.
+The weights of the network are a normal distribution instead of a single value. It makes the ouputs of each neuron a bit noise. The variance and mean are updated with the gradient rule.
 
 **[DARTS: Differentiable Architecture Search](https://arxiv.org/pdf/1806.09055.pdf)** [[code](https://github.com/quark0/darts)] _(Jun 2018)_  
 Efficiently design high-performance convolutional architectures for image classification and recurrent architectures for language modeling based on continuous relaxation and gradient descent in the architecture space.

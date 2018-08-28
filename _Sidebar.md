@@ -2,7 +2,7 @@
 
 ### Categories:
 
-* [Deep Reinforcement Learning](/serendeepia/papers/wiki/Reinforcement-Learning)
+* [Reinforcement Learning](/serendeepia/papers/wiki/Reinforcement-Learning)
 * [Generative Models (Autoencoders, GANs)](/serendeepia/papers/wiki/Generative-Models)
 * [Image](/serendeepia/papers/wiki/Image)
 * [Text](/serendeepia/papers/wiki/Text)

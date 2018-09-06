@@ -8,6 +8,7 @@
 * [Miscelanea](/serendeepia/papers/wiki/Miscelanea)
 
 ### **[Datasets](/serendeepia/papers/wiki/Datasets)**
+#### **[Google Dataset Search](https://toolbox.google.com/datasetsearch)**
 
 ### Curated lists
 

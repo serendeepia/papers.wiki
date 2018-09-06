@@ -14,6 +14,9 @@ list of 2600+ Open Data portals around the world
 **[Awesome Linguistics Resources for Spanish](https://github.com/dav009/awesome-spanish-nlp)** _(2015)_  
 Curated list of Linguistic Resources for doing Spanish NLP & CL.
 
+**[Review of existing facial expression databases that are often used in social
+psycholgy](https://journals.plos.org/plosone/article/file?type=supplementary&id=info:doi/10.1371/journal.pone.0032321.s001)**  
+
 ## Images
 
 **[DeepLesion](https://nihcc.app.box.com/v/DeepLesion)** _(Jul 2018)_  

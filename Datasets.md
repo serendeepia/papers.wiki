@@ -17,6 +17,8 @@ Curated list of Linguistic Resources for doing Spanish NLP & CL.
 **[Review of existing facial expression databases that are often used in social
 psycholgy](https://journals.plos.org/plosone/article/file?type=supplementary&id=info:doi/10.1371/journal.pone.0032321.s001)**  
 
+**[Figure Eight data for everyone](https://www.figure-eight.com/data-for-everyone/)**
+
 ## Images
 
 **[DeepLesion](https://nihcc.app.box.com/v/DeepLesion)** _(Jul 2018)_  

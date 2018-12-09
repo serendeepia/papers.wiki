@@ -1,4 +1,4 @@
-**[Exploration by Random Network Distillation](https://arxiv.org/pdf/1810.12894.pdf)** _(Oct 2018)_  
+**[Exploration by Random Network Distillation](https://arxiv.org/pdf/1810.12894.pdf)** [[code](https://github.com/openai/random-network-distillation)] _(Oct 2018)_  
 RND incentivizes visiting unfamiliar states by measuring how hard it is to predict the output of a fixed random neural network on visited states. 
 
 **[Self-Imitation Learning](https://arxiv.org/pdf/1806.05635.pdf)** _(Jun 2018)_  

@@ -1,3 +1,6 @@
+**[A Hierarchical Multi-task Approach for Learning Embeddings from Semantic Tasks](https://arxiv.org/pdf/1811.06031.pdf)** [[code](https://github.com/huggingface/hmtl)] _(Nov 2018)_  
+Train a network to perform several tasks where initial layers perform some tasks and deeper layers others. That is why is hierarchical.
+
 **[Attention Is All You Need](https://arxiv.org/pdf/1706.03762.pdf)** _(Dec 2017)_  
 Translation of sequences based solely on attention mechanisms, dispensing with recurrence and convolutions
 entirely.

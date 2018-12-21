@@ -7,6 +7,7 @@
 * [Image](/serendeepia/papers/wiki/Image)
 * [Text](/serendeepia/papers/wiki/Text)
 * [Audio](/serendeepia/papers/wiki/Audio)
+* [Graphs](/serendeepia/papers/wiki/Graphs)
 * [Miscelanea](/serendeepia/papers/wiki/Miscelanea)
 
 ### **[Datasets](/serendeepia/papers/wiki/Datasets)**

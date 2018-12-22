@@ -1,3 +1,6 @@
+**[Learning deep representations by mutual information estimation and maximization](https://arxiv.org/pdf/1808.06670.pdf)** _(Oct 2018)_  
+Unsupervised learning of representations by maximizing mutual information between an input and the output of a deep neural network encoder.
+
 **[Dropout is a special case of the stochastic delta rule: faster and more accurate deep learning](https://arxiv.org/pdf/1808.03578.pdf)** [[code](https://github.com/noahfl/densenet-sdr/)] _(Aug 2018)_  
 The weights of the network are a normal distribution instead of a single value. It makes the ouputs of each neuron a bit noise. The variance and mean are updated with the gradient rule.
 

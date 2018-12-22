@@ -1,3 +1,6 @@
+**[CurriculumNet: Weakly Supervised Learning from Large-Scale Web Images](https://arxiv.org/pdf/1808.01097.pdf)** [[code](https://github.com/MalongTech/research-curriculumnet)] _(Aug 2018)_  
+Train CNN with weakly labeled data from the internet. The training is performed using easy subsets (fewer noise data) and increasing complexity (more noise data).
+
 **[Tracking Emerges by Colorizing Videos](https://arxiv.org/pdf/1806.09594.pdf)** _(Jul 2018)_  
 Unsupervised learning of colorizing videos make tracking of objects emerge as the network needs to learn to track object to paint them.
 

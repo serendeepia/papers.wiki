@@ -31,6 +31,9 @@ Generative adversarial network that also maximizes the mutual information betwee
 
 ## Image
 
+**[Large Scale GAN Training for High Fidelity Natural Image Synthesis](https://arxiv.org/pdf/1809.11096.pdf)**  _(Sep 2018)_  
+GAN to create images trained over ImageNet and JFT-300M. 
+
 **[Glow: Generative Flow with Invertible 1×1 Convolutions](https://d4mucfpksywv.cloudfront.net/research-covers/glow/paper/glow.pdf)** [[code](https://github.com/openai/glow)] _(Jul 2018)_  
 Flow generative model (the decode is the inverse of the encoder, special ways to calculate the inverse of the matrix) of realistic images which uses invertible 1x1 convolutions and affine coupling layers.
 

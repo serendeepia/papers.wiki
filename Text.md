@@ -1,6 +1,9 @@
 **[A Hierarchical Multi-task Approach for Learning Embeddings from Semantic Tasks](https://arxiv.org/pdf/1811.06031.pdf)** [[code](https://github.com/huggingface/hmtl)] _(Nov 2018)_  
 Train a network to perform several tasks where initial layers perform some tasks and deeper layers others. That is why is hierarchical.
 
+**[BERT: Pre-training of Deep Bidirectional Transformers forLanguage Understanding](https://arxiv.org/pdf/1810.04805.pdf)** [[code](https://github.com/google-research/bert)] _(Oct 2018)_  
+Method of pre-training language representations, meaning that we train a general-purpose "language understanding" model on a large text corpus, and then use that model for downstream NLP tasks that we care about. 
+
 **[Attention Is All You Need](https://arxiv.org/pdf/1706.03762.pdf)** _(Dec 2017)_  
 Translation of sequences based solely on attention mechanisms, dispensing with recurrence and convolutions
 entirely.

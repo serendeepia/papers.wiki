@@ -8,6 +8,9 @@ Similar to the varational autoencoders but the distribution of the latent space 
 
 ## GANs Generative Adversarial Networks (basic research domain independent)
 
+**[MetaGAN: An Adversarial Approach to Few-Shot Learning](http://papers.nips.cc/paper/7504-metagan-an-adversarial-approach-to-few-shot-learning.pdf)** _(Dec 2018)_  
+New approach for few shot learners, it uses GANs to generate images as the sample domain but classifies them as fake. They help the classifier to improve.
+
 **[Self-Attention Generative Adversarial Networks](https://arxiv.org/pdf/1805.08318.pdf)** _(May 2018)_  
 Added self-attention to the GAN in order to create more realistic images. Attention helps to keep spatial contextual information and avoid things like dogs with 2 heads of 8 legs.
 

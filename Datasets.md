@@ -41,6 +41,9 @@ psycholgy](https://journals.plos.org/plosone/article/file?type=supplementary&id=
 
 ## Text
 
+**[OPUS](http://opus.nlpl.eu)** _(Dec 2018)_  
+Collection of translated texts from the web
+
 **[General Language Understanding Evaluation (GLUE)](https://gluebenchmark.com/)** _(Apr 2018)_  
 Nine sentence- or sentence-pair language understanding tasks built on established existing datasets
 

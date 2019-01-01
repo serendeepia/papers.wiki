@@ -34,6 +34,9 @@ Generative adversarial network that also maximizes the mutual information betwee
 
 ## Image
 
+**[A Style-Based Generator Architecture for Generative Adversarial Networks](https://arxiv.org/pdf/1812.04948.pdf)** [[code* to be released Jan 2019](https://docs.google.com/document/d/1SDbnM1nxLZNuwD8fQkIigUve_SlihgoCmvjN3e388Us/edit)] _(Dec 2018)_  
+Face generation based on a source image to have the style of a target image.
+
 **[Large Scale GAN Training for High Fidelity Natural Image Synthesis](https://arxiv.org/pdf/1809.11096.pdf)**  _(Sep 2018)_  
 GAN to create images trained over ImageNet and JFT-300M. 
 

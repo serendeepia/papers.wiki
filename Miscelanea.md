@@ -1,3 +1,6 @@
+**[An Empirical Model of Large-Batch Training](https://arxiv.org/pdf/1812.06162.pdf)** _(Dec 2018)_  
+The gradient noise scale predicts the parallelizability of neural network training. Complex tasks tend to have noisier gradients, increasingly large batch sizes are likely to become useful.
+
 **[Learning deep representations by mutual information estimation and maximization](https://arxiv.org/pdf/1808.06670.pdf)** _(Oct 2018)_  
 Unsupervised learning of representations by maximizing mutual information between an input and the output of a deep neural network encoder.
 

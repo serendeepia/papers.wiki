@@ -21,6 +21,9 @@ psycholgy](https://journals.plos.org/plosone/article/file?type=supplementary&id=
 
 ## Images
 
+**[FFHQ](https://docs.google.com/document/d/1SDbnM1nxLZNuwD8fQkIigUve_SlihgoCmvjN3e388Us/edit)** _(Jan 2019* to be released)_  
+High quality faces dataset from Flickr collected by nvidia. 70.000 Images at 1024x1024
+
 **[NoCaps](https://nocaps.org)** _(Dec 2018)_  
 166.100 human-generated captions describing 15.100 images from the Open Images validation and test sets
 

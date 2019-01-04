@@ -66,7 +66,7 @@ _empty_
 
 ## Video
 
-**[Video-to-Video Synthesis](https://arxiv.org/pdf/1808.06601.pdf)** _(Dec 2018)_  
+**[Video-to-Video Synthesis](https://arxiv.org/pdf/1808.06601.pdf)** [[code](https://github.com/NVIDIA/vid2vid)] _(Dec 2018)_  
 Video-to-video synthesis with GANs with a spatio-temporal adversarial objective to maintain the spacial coherence of the elements in the video.
 
 **[Towards Accurate Generative Models of Video: A New Metric & Challenges](https://arxiv.org/pdf/1812.01717.pdf)** _(Dec 2018)_  

@@ -1,3 +1,6 @@
+**[Visualizing Deep Similarity Networks](https://arxiv.org/pdf/1901.00536v1.pdf)** _(Jan 2019)_  
+Visualize the image regions responsible for pairwise similarity in an embedding network.
+
 **[CurriculumNet: Weakly Supervised Learning from Large-Scale Web Images](https://arxiv.org/pdf/1808.01097.pdf)** [[code](https://github.com/MalongTech/research-curriculumnet)] _(Aug 2018)_  
 Train CNN with weakly labeled data from the internet. The training is performed using easy subsets (fewer noise data) and increasing complexity (more noise data). The split is done by density clustering algorithm.
 

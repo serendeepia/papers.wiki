@@ -21,6 +21,9 @@ psycholgy](https://journals.plos.org/plosone/article/file?type=supplementary&id=
 
 ## Images
 
+**[Tencent ML](https://github.com/Tencent/tencent-ml-images)** _(Jan 2019)_  
+OpenImages + ImageNet datasets
+
 **[FFHQ](https://docs.google.com/document/d/1SDbnM1nxLZNuwD8fQkIigUve_SlihgoCmvjN3e388Us/edit)** _(Jan 2019* to be released)_  
 High quality faces dataset from Flickr collected by nvidia. 70.000 Images at 1024x1024
 

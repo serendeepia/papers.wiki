@@ -37,6 +37,9 @@ Generative adversarial network that also maximizes the mutual information betwee
 
 ## Image
 
+**[InstaGAN: Instance-aware Image-to-Image Translation](https://arxiv.org/pdf/1812.10889.pdf)** [[code](https://github.com/sangwoomo/instagan)] _(Dec 2018)_  
+Image translation aware of the shape of the elements to transform with segmentation masks and a loss to preserve the same background.
+
 **[A Style-Based Generator Architecture for Generative Adversarial Networks](https://arxiv.org/pdf/1812.04948.pdf)** [[code* to be released Jan 2019](https://docs.google.com/document/d/1SDbnM1nxLZNuwD8fQkIigUve_SlihgoCmvjN3e388Us/edit)] _(Dec 2018)_  
 Face generation based on a source image to have the style of a target image.
 

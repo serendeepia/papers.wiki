@@ -21,6 +21,9 @@ psycholgy](https://journals.plos.org/plosone/article/file?type=supplementary&id=
 
 ## Images
 
+**[CheXpert](https://stanfordmlgroup.github.io/competitions/chexpert/)** _(Jan 2019)_  
+Dataset for chest radiograph interpretation, consisting of 224,316 chest radiographs of 65,240 patients. 
+
 **[Tencent ML](https://github.com/Tencent/tencent-ml-images)** _(Jan 2019)_  
 OpenImages + ImageNet datasets
 
@@ -46,6 +49,9 @@ High quality faces dataset from Flickr collected by nvidia. 70.000 Images at 102
 200k face images, 5 landmark locations, 40 binary attributes
 
 ## Text
+
+**[The Natural Questions Dataset](https://ai.google.com/research/NaturalQuestions)** _(Jan 2019)_  
+Natural Questions contains 307K training examples, 8K examples for development, and a further 8K examples for testing.
 
 **[OPUS](http://opus.nlpl.eu)** _(Dec 2018)_  
 Collection of translated texts from the web

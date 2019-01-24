@@ -65,7 +65,7 @@ Using fake sentences (word shuffling, word dropping) to improve the encoding of 
 
 ## Audio
 
-**[StarGAN-VC: Non-parallel many-to-many voice conversion with star generative adversarial networks]()** _(Jun 2018)_  
+**[StarGAN-VC: Non-parallel many-to-many voice conversion with star generative adversarial networks]()** [[code](https://github.com/hujinsen/StarGAN-Voice-Conversion)] _(Jun 2018)_  
 StarGan for voices.  Requires only several minutes of speech, it is fast and it learns many-to-many mappings.
 
 ## Video

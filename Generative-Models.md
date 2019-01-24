@@ -76,6 +76,9 @@ Video-to-video synthesis with GANs with a spatio-temporal adversarial objective 
 **[Towards Accurate Generative Models of Video: A New Metric & Challenges](https://arxiv.org/pdf/1812.01717.pdf)** _(Dec 2018)_  
 A new metric to measure video generated, the Frechet Video Distance based on the Frechet Inception Distance, and a dataset for video creation using Starcraft.
 
+**[Photo Wake-Up: 3D Character Animation from a Single Photo](https://arxiv.org/pdf/1812.02246.pdf)** _(Dec 2018)_  
+Method and application for animating a human subject from a single photo. E.g., the character can walk out, run, sit, or jump in 3D.
+
 ## 3D
 
 **[3D Point-Capsule Networks](https://arxiv.org/pdf/1812.10775.pdf)** _(Dec 2018)_  

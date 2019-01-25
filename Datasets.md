@@ -78,6 +78,11 @@ sentiment labels for 215,154 phrases in the parse trees of 11,855 sentences
 
 _empty_
 
+## Video
+
+**[AVA](https://research.google.com/ava/)** _(Jan 2019)_  
+Two datasets: associates speaking activity with a visible face resulting in 3.65 million frames labeled across ~39K face tracks; and, densely annotates audio-based speech activity in videos, and explicitly labels 3 background noise conditions, resulting in ~46K labeled segments spanning 45 hours of data.
+
 ## Miscelanea
 
 **[Academic torrents](http://academictorrents.com/)**  

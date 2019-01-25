@@ -80,7 +80,7 @@ _empty_
 
 ## Video
 
-**[YouTube-8M](https://research.google.com/youtube8m/) _(Jan 2019)_  
+**[YouTube-8M](https://research.google.com/youtube8m/)** _(Jan 2019)_  
 Large-scale labeled video dataset that consists of millions of YouTube video IDs, with high-quality machine-generated annotations from a diverse vocabulary of 3,800+ visual entities, 3 labels per video on average.
 
 **[AVA](https://research.google.com/ava/)** _(Jan 2019)_  

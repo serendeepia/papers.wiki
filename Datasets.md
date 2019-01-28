@@ -91,6 +91,9 @@ Two datasets: associates speaking activity with a visible face resulting in 3.65
 
 ## Miscelanea
 
+**[Robotrix](https://github.com/3dperceptionlab/therobotrix)** _(Jan 2019)_  
+512 sequences of actions taking place across 16 simulated rooms, rendered at high-definition via the Unreal Engine. A robot avatar which uses its hands to interact with the objects.
+
 **[Academic torrents](http://academictorrents.com/)**  
 Torrents for different academic resources, including some datasets.
 
@@ -99,4 +102,3 @@ Torrents for different academic resources, including some datasets.
 
 **[OpenAI Gym](https://gym.openai.com/)** _(2016)_  
 Toolkit for developing and comparing reinforcement learning algorithms
-

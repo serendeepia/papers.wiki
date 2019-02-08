@@ -21,6 +21,9 @@ psycholgy](https://journals.plos.org/plosone/article/file?type=supplementary&id=
 
 ## Images
 
+**[Diversity in Faces Dataset](https://www.research.ibm.com/artificial-intelligence/trusted-ai/diversity-in-faces/)** _(Feb 2019)_  
+Annotations of 1 million human facial images
+
 **[HDR+ Burst Photography Dataset](http://hdrplusdata.org)** _(Jan 2019)_  
 3,640 bursts of full-resolution raw images, made up of 28,461 individual images, along with HDR+ intermediate and final results for comparison.
 

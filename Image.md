@@ -1,6 +1,6 @@
 ## Weakly Supervised Object Recognition
 
-**[ Is object localization for free? – Weakly-supervised learning with convolutional neural networks] (https://www.di.ens.fr/~josef/publications/Oquab15.pdf)** _(04 2015)_
+**[Is object localization for free? – Weakly-supervised learning with convolutional neural networks] (https://www.di.ens.fr/~josef/publications/Oquab15.pdf)** _(04 2015)_
 They present a method to perform object detection without bounding boxes, using a conv layer instead of a softmax to perform discriminative classification in a convolutional way and define several discriminative bounding boxes
 
 

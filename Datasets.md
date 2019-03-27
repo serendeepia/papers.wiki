@@ -1,5 +1,8 @@
 ## Curated lists
 
+**[Dataset List](https://www.datasetlist.com/)**  
+A list of the biggest datasets for machine learning from across the web.
+
 **[Awesome Public Datasets](https://github.com/awesomedata/awesome-public-datasets)**  
 This list of a topic-centric public data sources in high quality. They are collected and tidied from blogs, answers, and user responses.
 

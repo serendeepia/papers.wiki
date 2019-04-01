@@ -8,6 +8,9 @@ Similar to the varational autoencoders but the distribution of the latent space 
 
 ## GANs Generative Adversarial Networks (basic research domain independent)
 
+**[Towards a Deeper Understanding of Adversarial Losses](https://arxiv.org/pdf/1901.08753.pdf)** _(Jan 2019)_  
+Comparion of different GAN loss functions and gradiente penalties for regularization.
+
 **[MetaGAN: An Adversarial Approach to Few-Shot Learning](http://papers.nips.cc/paper/7504-metagan-an-adversarial-approach-to-few-shot-learning.pdf)** _(Dec 2018)_  
 New approach for few shot learners, it uses GANs to generate images as the sample domain but classifies them as fake. They help the classifier to improve.
 

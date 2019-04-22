@@ -1,3 +1,6 @@
+**[A Deep Neural Network for Unsupervised Anomaly Detection and Diagnosis in Multivariate Time Series Data](https://arxiv.org/pdf/1811.08055.pdf)** _(Nov 2018)_  
+A correlation matrix is created with a period of different signals and this matrix is used in an autoencoder with recurrent networks and convolutions. Differences with the decoded matrix detect the anomalies.
+
 **[An Empirical Model of Large-Batch Training](https://arxiv.org/pdf/1812.06162.pdf)** _(Dec 2018)_  
 The gradient noise scale predicts the parallelizability of neural network training. Complex tasks tend to have noisier gradients, increasingly large batch sizes are likely to become useful.
 

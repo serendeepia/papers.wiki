@@ -4,6 +4,7 @@
 * [Text](/serendeepia/papers/wiki/Text)
 * [Audio](/serendeepia/papers/wiki/Audio)
 * [Graphs](/serendeepia/papers/wiki/Graphs)
+* [Video&4D](/serendeepia/papers/wiki/Video)
 * [Reinforcement Learning](/serendeepia/papers/wiki/Reinforcement-Learning)
 * [Generative Models (Autoencoders, GANs, etc)](/serendeepia/papers/wiki/Generative-Models)
 * [Miscelanea](/serendeepia/papers/wiki/Miscelanea)

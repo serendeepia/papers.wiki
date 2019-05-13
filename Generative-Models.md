@@ -4,9 +4,12 @@
 Varational Autoencoder with an adjustable hyperparameter beta that balances latent channel capacity and independence constraints with reconstruction accuracy. It helps to disentangled the latent space.
 
 **[Adversarial Autoencoders](https://arxiv.org/pdf/1511.05644.pdf)** [[code](https://github.com/conan7882/adversarial-autoencoders-tf/)] _(Nov 2015)_  
-Similar to the varational autoencoders but the distribution of the latent space is forced with a discriminator as in the GANs.
+Similar to the variational autoencoders but the distribution of the latent space is forced with a discriminator as in the GANs.
 
 ## GANs Generative Adversarial Networks (basic research domain independent)
+
+**[Improved Precision and Recall Metric for Assessing Generative Models](https://arxiv.org/pdf/1904.06991.pdf)** _(Apr 2019)_  
+Precision and recall metrics for generative models using mainfolds with features vectors (in an already trained network as Inception) samples of the generated and the real dataset distributions.
 
 **[Towards a Deeper Understanding of Adversarial Losses](https://arxiv.org/pdf/1901.08753.pdf)** _(Jan 2019)_  
 Comparion of different GAN loss functions and gradiente penalties for regularization.

@@ -1,3 +1,6 @@
+**[InfoBot: Transfer and exploration via the information bottleneck](https://arxiv.org/pdf/1901.10902.pdf)** _(Apr 2019)_  
+Using information bottleneck (variational encoder) in agent to improve generalization and exploration of states.
+
 **[Exploration by Random Network Distillation](https://arxiv.org/pdf/1810.12894.pdf)** [[code](https://github.com/openai/random-network-distillation)] _(Oct 2018)_  
 RND incentivizes visiting unfamiliar states by measuring how hard it is to predict the output of a fixed random neural network on visited states. 
 

@@ -8,7 +8,8 @@
 * [Text](/serendeepia/papers/wiki/Text)
 * [Audio](/serendeepia/papers/wiki/Audio)
 * [Graphs](/serendeepia/papers/wiki/Graphs)
-* [Video&4D](/serendeepia/papers/wiki/Video)
+* [Video](/serendeepia/papers/wiki/Video)
+* [3D](/serendeepia/papers/wiki/3D)
 * [Miscelanea](/serendeepia/papers/wiki/Miscelanea)
 
 ### **[Datasets](/serendeepia/papers/wiki/Datasets)**

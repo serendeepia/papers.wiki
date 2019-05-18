@@ -1,3 +1,6 @@
+**[Searching for MobileNetV3](https://arxiv.org/pdf/1905.02244.pdf)** _(May 2019)_  
+Improved Image network for mobile.
+
 **[Visualizing Deep Similarity Networks](https://arxiv.org/pdf/1901.00536v1.pdf)** _(Jan 2019)_  
 Visualize the image regions responsible for pairwise similarity in an embedding network.
 

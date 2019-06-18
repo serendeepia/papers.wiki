@@ -30,6 +30,10 @@ psycholgy](https://journals.plos.org/plosone/article/file?type=supplementary&id=
 **[Diversity in Faces Dataset](https://www.research.ibm.com/artificial-intelligence/trusted-ai/diversity-in-faces/)** _(Feb 2019)_  
 Annotations of 1 million human facial images
 
+**[DeepFashion2](https://arxiv.org/pdf/1901.07973.pdf)** [[GitHub](https://github.com/switchablenorms/DeepFashion2)] _(Jan 2019)_  
+Four: clothes detection, pose estimation, segmentation, and retrieval. 801K clothing items where
+each item has rich annotations such as style, scale, viewpoint, occlusion, bounding box, dense landmarks and masks.
+
 **[HDR+ Burst Photography Dataset](http://hdrplusdata.org)** _(Jan 2019)_  
 3,640 bursts of full-resolution raw images, made up of 28,461 individual images, along with HDR+ intermediate and final results for comparison.
 

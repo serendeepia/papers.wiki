@@ -104,7 +104,7 @@ Two datasets: associates speaking activity with a visible face resulting in 3.65
 
 ## 3D
 
-**[Replica Dataset](https://github.com/facebookresearch/Replica-Dataset)** _(Jun 2019)_
+**[Replica Dataset](https://github.com/facebookresearch/Replica-Dataset)** _(Jun 2019)_  
 High quality reconstructions of a variety of indoor spaces (dense geometry, high resolution and high dynamic range textures, glass and mirror surface information, planar segmentation as well as semantic class and instance segmentation).
 
 ## Miscelanea

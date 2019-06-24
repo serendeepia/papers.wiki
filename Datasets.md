@@ -64,6 +64,9 @@ High quality faces dataset from Flickr collected by nvidia. 70.000 Images at 102
 **[CelebFaces Attributes Dataset (CelebA)](http://mmlab.ie.cuhk.edu.hk/projects/CelebA.html)** _(2015)_   
 200k face images, 5 landmark locations, 40 binary attributes
 
+**[The Child Affective Facial Expression (CAFE) set](https://nyu.databrary.org/volume/30)** _(Jul 2014)_  
+Photographs taken of 2- to 8-year-old children posing for 6 emotional facial expressions—sadness, happiness, surprise, anger, disgust, and fear—plus a neutral face. 
+
 ## Text
 
 **[The Natural Questions Dataset](https://ai.google.com/research/NaturalQuestions)** _(Jan 2019)_  

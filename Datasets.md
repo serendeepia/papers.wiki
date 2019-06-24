@@ -90,6 +90,9 @@ Evaluation toolkit for sentence embeddings
 **[The Stanford Sentiment Treebank](https://nlp.stanford.edu/sentiment/index.html)** _(2013)_  
 sentiment labels for 215,154 phrases in the parse trees of 11,855 sentences
 
+**[European Parliament Proceedings Parallel Corpus 1996-2011](http://www.statmt.org/europarl/)** _(2005)_  
+Translation of millions of sentences of 21 European languages.
+
 ## Audio
 
 _empty_

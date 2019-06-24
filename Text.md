@@ -1,3 +1,6 @@
+**[Transformer-XL: Attentive Language Models Beyond a Fixed-Length Context](https://arxiv.org/pdf/1901.02860)** [[code](https://github.com/kimiyoung/transformer-xl)] _(Jun 2019)_  
+Transformers without fixed length restriction
+
 **[A Hierarchical Multi-task Approach for Learning Embeddings from Semantic Tasks](https://arxiv.org/pdf/1811.06031.pdf)** [[code](https://github.com/huggingface/hmtl)] _(Nov 2018)_  
 Train a network to perform several tasks where initial layers perform some tasks and deeper layers others. That is why is hierarchical.
 

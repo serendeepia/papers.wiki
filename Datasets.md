@@ -1,5 +1,8 @@
 ## Curated lists
 
+**[DeepMind open datasets](https://deepmind.com/research/open-source/open-source-datasets/)**  
+List of open datasets of Deep Mind
+
 **[Dataset List](https://www.datasetlist.com/)**  
 A list of the biggest datasets for machine learning from across the web.
 

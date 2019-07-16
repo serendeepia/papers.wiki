@@ -80,7 +80,7 @@ StarGan for voices.  Requires only several minutes of speech, it is fast and it 
 ## Video
 
 **[Efficient Video Generation on Complex Datasets](https://arxiv.org/pdf/1907.06571.pdf)** _(Jul 2019)_  
-DVD-GAN: BigGAN for videos. It uses 2 discriminators: a Spatial Discriminator (for frames) and a Temporal Discriminator in a downscale version of the video (for movement).
+DVD-GAN: BigGAN for videos. It uses 2 discriminators: a Spatial Discriminator (for frames) and a Temporal Discriminator in a downscale version of the video (for movement); and a special attention to be efficient.
 
 **[Video-to-Video Synthesis](https://arxiv.org/pdf/1808.06601.pdf)** [[code](https://github.com/NVIDIA/vid2vid)] _(Dec 2018)_  
 Video-to-video synthesis with GANs with a spatio-temporal adversarial objective to maintain the spacial coherence of the elements in the video.

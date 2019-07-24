@@ -78,6 +78,9 @@ Natural Questions contains 307K training examples, 8K examples for development, 
 **[OPUS](http://opus.nlpl.eu)** _(Dec 2018)_  
 Collection of translated texts from the web
 
+**[Toxic Comment Classification](https://www.kaggle.com/c/jigsaw-toxic-comment-classification-challenge/data)** _(Jun 2018)_  
+150k comments of wikipedia with the labels: toxic, severe_toxic, obscene, threat, insult and identity_hate.
+
 **[General Language Understanding Evaluation (GLUE)](https://gluebenchmark.com/)** _(Apr 2018)_  
 Nine sentence- or sentence-pair language understanding tasks built on established existing datasets
 

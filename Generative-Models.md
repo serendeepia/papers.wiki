@@ -1,5 +1,8 @@
 ## Autoencoders (basic research domain independent)
 
+**[Tutorial: Deriving the Standard Variational Autoencoder (VAE) Loss Function](https://arxiv.org/pdf/1907.08956.pdf)** _(Jul 2019)_  
+Tutorial for the loss function of VAEs
+
 **[beta-VAE: Learning Basic Visual Concepts with a Constrained Variational Framework](https://openreview.net/pdf?id=Sy2fzU9gl)** _(Apr 2017)_  
 Varational Autoencoder with an adjustable hyperparameter beta that balances latent channel capacity and independence constraints with reconstruction accuracy. It helps to disentangled the latent space.
 

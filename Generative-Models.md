@@ -77,7 +77,10 @@ Using fake sentences (word shuffling, word dropping) to improve the encoding of 
 
 ## Audio
 
-**[StarGAN-VC: Non-parallel many-to-many voice conversion with star generative adversarial networks]()** [[code](https://github.com/hujinsen/StarGAN-Voice-Conversion)] _(Jun 2018)_  
+**[Transfer Learning from Speaker Verification to Multispeaker Text-To-Speech Synthesis](https://arxiv.org/pdf/1806.04558.pdf)** [[code](https://github.com/CorentinJ/Real-Time-Voice-Cloning)] _(Jan 2019)_  
+Creates audio based on text using the voice of a speaker. It only requires a few seconds of real audio to create an embedding and use it to produce a similar voice.
+
+**[StarGAN-VC: Non-parallel many-to-many voice conversion with star generative adversarial networks](https://arxiv.org/pdf/1806.02169.pdf)** [[code](https://github.com/hujinsen/StarGAN-Voice-Conversion)] _(Jun 2018)_  
 StarGan for voices.  Requires only several minutes of speech, it is fast and it learns many-to-many mappings.
 
 ## Video

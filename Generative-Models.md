@@ -49,6 +49,9 @@ Generative adversarial network that also maximizes the mutual information betwee
 
 ## Image
 
+**[SC-FEGAN: Face Editing Generative Adversarial Network with User’s Sketch and Color](https://arxiv.org/pdf/1902.06838.pdf)** [[code](https://github.com/run-youngjoo/SC-FEGAN)] _(Feb 2019)_  
+Uses image restoration based on sketches to change details of faces.
+
 **[InstaGAN: Instance-aware Image-to-Image Translation](https://arxiv.org/pdf/1812.10889.pdf)** [[code](https://github.com/sangwoomo/instagan)] _(Dec 2018)_  
 Image translation aware of the shape of the elements to transform with segmentation masks and a loss to preserve the same background.
 

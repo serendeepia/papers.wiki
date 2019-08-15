@@ -4,6 +4,9 @@ A key-value memory layer that can scale to very large sizes while keeping exact 
 **[Transformer-XL: Attentive Language Models Beyond a Fixed-Length Context](https://arxiv.org/pdf/1901.02860)** [[code](https://github.com/kimiyoung/transformer-xl)] _(Jun 2019)_  
 Transformers without fixed length restriction
 
+**[Language Models are Unsupervised Multitask Learners](https://d4mucfpksywv.cloudfront.net/better-language-models/language_models_are_unsupervised_multitask_learners.pdf)** [[code](https://github.com/openai/gpt-2)] _(Feb 2019)_  
+GPT-2 model of open AI for text
+
 **[A Hierarchical Multi-task Approach for Learning Embeddings from Semantic Tasks](https://arxiv.org/pdf/1811.06031.pdf)** [[code](https://github.com/huggingface/hmtl)] _(Nov 2018)_  
 Train a network to perform several tasks where initial layers perform some tasks and deeper layers others. That is why is hierarchical.
 

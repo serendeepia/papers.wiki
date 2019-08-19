@@ -104,8 +104,10 @@ Translation of millions of sentences of 21 European languages.
 
 ## Audio
 
-**[Million Song dataset](http://millionsongdataset.com/)** _(Jan 2011)_  
+**[ToyADMOS](https://github.com/YumaKoizumi/ToyADMOS-dataset)** _(Aug 2019)_  
+540 hours of normal machine operating sounds and over 12,000 samples of anomalous sounds collected with four microphones at a 48kHz sampling rate
 
+**[Million Song dataset](http://millionsongdataset.com/)** _(Jan 2011)_  
 
 ## Video
 

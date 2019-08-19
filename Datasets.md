@@ -124,6 +124,9 @@ High quality reconstructions of a variety of indoor spaces (dense geometry, high
 
 ## Miscelanea
 
+**[bsuite - Behaviour Suite for Reinforcement Learning](https://github.com/deepmind/bsuite)** _(Aug 2019)_  
+Collection of carefully-designed experiments that investigate core capabilities of reinforcement learning 
+
 **[Robotrix](https://github.com/3dperceptionlab/therobotrix)** _(Jan 2019)_  
 512 sequences of actions taking place across 16 simulated rooms, rendered at high-definition via the Unreal Engine. A robot avatar which uses its hands to interact with the objects.
 

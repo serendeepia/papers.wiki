@@ -1,4 +1,6 @@
 ## Curated lists
+**[EGG datasets](https://github.com/meagmohit/EEG-Datasets)**  
+A list of all public EEG-datasets. This list of EEG-resources is not exhaustive. If you find something new, or have explored any unfiltered link in-depth, please update the repository.
 
 **[DeepMind open datasets](https://deepmind.com/research/open-source/open-source-datasets/)**  
 List of open datasets of Deep Mind

@@ -29,7 +29,7 @@ psycholgy](https://journals.plos.org/plosone/article/file?type=supplementary&id=
 
 ## Images
 
-**[1mFakeFaces](https://archive.org/details/1mFakeFaces)** _(Jun 2019)_  
+**[1mFakeFaces](https://archive.org/details/1mFakeFaces) [other link](https://generated.photos/)** _(Jun 2019)_  
 1 million images of fake faces generated with styleGAN
 
 **[Diversity in Faces Dataset](https://www.research.ibm.com/artificial-intelligence/trusted-ai/diversity-in-faces/)** _(Feb 2019)_  

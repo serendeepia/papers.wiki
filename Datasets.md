@@ -74,6 +74,9 @@ Photographs taken of 2- to 8-year-old children posing for 6 emotional facial exp
 
 ## Text
 
+**[Code Search Challenge](https://github.blog/2019-09-26-introducing-the-codesearchnet-challenge/)** _(Sep 2019)_  
+Annotated code by github to perform search over the code.
+
 **[The Natural Questions Dataset](https://ai.google.com/research/NaturalQuestions)** _(Jan 2019)_  
 Natural Questions contains 307K training examples, 8K examples for development, and a further 8K examples for testing.
 

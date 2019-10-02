@@ -80,6 +80,9 @@ Using fake sentences (word shuffling, word dropping) to improve the encoding of 
 
 ## Audio
 
+**[High Fidelity Speech Synthesis with Adversarial Networks](https://arxiv.org/pdf/1909.11646.pdf)** _(Sep 2019)_  
+GAN-TTS Text to speech mode created with GANs. New cuantitative metric based on Frechet Inception Distance. Slightly worse than WaveNet.
+
 **[Transfer Learning from Speaker Verification to Multispeaker Text-To-Speech Synthesis](https://arxiv.org/pdf/1806.04558.pdf)** [[code](https://github.com/CorentinJ/Real-Time-Voice-Cloning)] _(Jan 2019)_  
 Creates audio based on text using the voice of a speaker. It only requires a few seconds of real audio to create an embedding and use it to produce a similar voice.
 

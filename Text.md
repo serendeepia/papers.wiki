@@ -1,3 +1,6 @@
+**[Extreme Language Model Compression with Optimal Subwords and Shared Projections](https://arxiv.org/pdf/1909.11687.pdf)** _(Sept 2019)_  
+Tiny BERT. Master-student training to decrease the BERT model.
+
 **[Large Memory Layers with Product Keys](https://arxiv.org/pdf/1907.05242.pdf)** [[code](https://github.com/facebookresearch/XLM)] _(Jul 2019)_  
 A key-value memory layer that can scale to very large sizes while keeping exact search on the key space.
 

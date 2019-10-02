@@ -116,6 +116,9 @@ Translation of millions of sentences of 21 European languages.
 
 ## Video
 
+**[FaceForensics](https://github.com/ondyari/FaceForensics/)** _(Sep 2019)_  
+DeepFake videos. The DeepFakeDetection dataset contains over 363 original sequences from 28 paid actors in 16 different scenes as well as over 3000 manipulated videos using DeepFakes.
+
 **[YouTube-8M](https://research.google.com/youtube8m/)** _(Jan 2019)_  
 Large-scale labeled video dataset that consists of millions of YouTube video IDs, with high-quality machine-generated annotations from a diverse vocabulary of 3,800+ visual entities, 3 labels per video on average.
 

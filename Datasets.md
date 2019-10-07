@@ -29,6 +29,9 @@ psycholgy](https://journals.plos.org/plosone/article/file?type=supplementary&id=
 
 ## Images
 
+**[WiderPerson](http://www.cbsr.ia.ac.cn/users/sfzhang/WiderPerson/)** _(Oct 2019)_  
+A Diverse Dataset for Dense Pedestrian Detection in the Wild. 13,382 images and label about 400K annotations with various kinds of occlusions
+
 **[1mFakeFaces](https://archive.org/details/1mFakeFaces) [other link](https://generated.photos/)** _(Jun 2019)_  
 1 million images of fake faces generated with styleGAN
 

@@ -107,3 +107,8 @@ Method and application for animating a human subject from a single photo. E.g., 
 
 **[3D Point-Capsule Networks](https://arxiv.org/pdf/1812.10775.pdf)** _(Dec 2018)_  
 An autoencoder for 3D objects using 3D capsule networks.
+
+##  Graphs
+
+**[Neural Turtle Graphics for Modeling City Road Layouts](https://arxiv.org/pdf/1910.02055.pdf)** _(Oct 2019)_  
+A GAN to generate graphs for road modeling with recurrent encoders and decoder.

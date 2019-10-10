@@ -1,3 +1,6 @@
+**[CTRL: A Conditional Transformer Language Model for Controllable Generation](https://arxiv.org/pdf/1909.05858.pdf)** [[code](https://github.com/salesforce/ctrl)] _(Sept 2019)_  
+Language transformer model with context text to generate content.
+
 **[Extreme Language Model Compression with Optimal Subwords and Shared Projections](https://arxiv.org/pdf/1909.11687.pdf)** _(Sept 2019)_  
 Tiny BERT. Master-student training to decrease the BERT model.
 

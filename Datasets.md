@@ -1,4 +1,5 @@
 ## Curated lists
+
 **[EGG datasets](https://github.com/meagmohit/EEG-Datasets)**  
 A list of all public EEG-datasets. This list of EEG-resources is not exhaustive. If you find something new, or have explored any unfiltered link in-depth, please update the repository.
 
@@ -37,6 +38,9 @@ A Diverse Dataset for Dense Pedestrian Detection in the Wild. 13,382 images and 
 
 **[Diversity in Faces Dataset](https://www.research.ibm.com/artificial-intelligence/trusted-ai/diversity-in-faces/)** _(Feb 2019)_  
 Annotations of 1 million human facial images
+
+**[Flickr-Faces-HQ Dataset (FFHQ)](https://github.com/NVlabs/ffhq-dataset)** _(Feb 2019)_  
+70k images from flicker for faces
 
 **[DeepFashion2](https://arxiv.org/pdf/1901.07973.pdf)** [[GitHub](https://github.com/switchablenorms/DeepFashion2)] _(Jan 2019)_  
 Four: clothes detection, pose estimation, segmentation, and retrieval. 801K clothing items where

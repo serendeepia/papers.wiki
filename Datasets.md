@@ -139,6 +139,9 @@ High quality reconstructions of a variety of indoor spaces (dense geometry, high
 
 ## Miscelanea
 
+**[Google Research Football](https://github.com/google-research/football)** _(Dec 2019)_  
+Soccer game for Reinforcement learning by google
+
 **[MIMIC-CXR Database](https://physionet.org/content/mimic-cxr/2.0.0/)** _(Sep 2019)_  
 Chest radiographs in DICOM format with free-text radiology reports. The dataset contains 377,110 images corresponding to 227,835 radiographic studies performed.
 

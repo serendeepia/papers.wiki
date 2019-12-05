@@ -1,3 +1,6 @@
+**[Rigging the Lottery: Making All Tickets Winners](https://arxiv.org/pdf/1911.11134.pdf)** _(Dec 2019)_  
+A method to get a sparse network efficiently by dropping and growing connection, without starting from a dense network.
+
 **[A Deep Neural Network for Unsupervised Anomaly Detection and Diagnosis in Multivariate Time Series Data](https://arxiv.org/pdf/1811.08055.pdf)** _(Nov 2018)_  
 A correlation matrix is created with a period of different signals and this matrix is used in an autoencoder with recurrent networks and convolutions. Differences with the decoded matrix detect the anomalies.
 

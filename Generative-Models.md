@@ -52,6 +52,9 @@ Generative adversarial network that also maximizes the mutual information betwee
 **[MSG-GAN: Multi-Scale Gradients for Generative Adversarial Networks](https://arxiv.org/pdf/1903.06048.pdf)** [[code](https://github.com/akanimax/msg-stylegan-tf)] _(Nov 2019)_  
 Skip connections between the generator and discriminator (as in the U-net) in order to transfer the gradients to all layers in the generator. It can generate big images and the progressive GANs.
 
+**[SinGAN: Learning a Generative Model from a Single Natural Image](https://arxiv.org/pdf/1905.01164.pdf)** _(Sep 2019)_  
+Create new images with a cascade of GANs, from lower resolution to higher. The image is improved in each GAN. Can be use paint to image, editing, superresolution, ...
+
 **[SC-FEGAN: Face Editing Generative Adversarial Network with User’s Sketch and Color](https://arxiv.org/pdf/1902.06838.pdf)** [[code](https://github.com/run-youngjoo/SC-FEGAN)] _(Feb 2019)_  
 Uses image restoration based on sketches to change details of faces.
 

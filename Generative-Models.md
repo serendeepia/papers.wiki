@@ -11,6 +11,9 @@ Similar to the variational autoencoders but the distribution of the latent space
 
 ## GANs Generative Adversarial Networks (basic research domain independent)
 
+**[Detecting GAN Generated Errors](https://arxiv.org/pdf/1912.00527.pdf)** _(Dec 2010)_  
+New network which discriminates each element (pixel) as real of fake.
+
 **[Improved Precision and Recall Metric for Assessing Generative Models](https://arxiv.org/pdf/1904.06991.pdf)** _(Apr 2019)_  
 Precision and recall metrics for generative models using mainfolds with features vectors (in an already trained network as Inception) samples of the generated and the real dataset distributions.
 

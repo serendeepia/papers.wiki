@@ -1,3 +1,6 @@
+**[Image Segmentation Using Deep Learning: A Survey](https://arxiv.org/pdf/2001.05566.pdf)** _(Jan 2020)_  
+Survey of image segmentation.
+
 **[Searching for MobileNetV3](https://arxiv.org/pdf/1905.02244.pdf)** _(May 2019)_  
 Improved Image network for mobile.
 

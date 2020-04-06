@@ -1,3 +1,6 @@
+**[Proving the Lottery Ticket Hypothesis: Pruning is All You Need](https://arxiv.org/pdf/2002.00585.pdf)** _(Feb 2020)_  
+Given an over parametrized neural network, you can find a smaller one pruning the neurons with same accuracy as a target network.
+
 **[Rigging the Lottery: Making All Tickets Winners](https://arxiv.org/pdf/1911.11134.pdf)** _(Dec 2019)_  
 A method to get a sparse network efficiently by dropping and growing connection, without starting from a dense network.
 

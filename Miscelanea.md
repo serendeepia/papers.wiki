@@ -1,3 +1,6 @@
+**[AutoML-Zero: Evolving Machine Learning Algorithms From Scratch](https://arxiv.org/pdf/2003.03384.pdf)** [[code](https://github.com/google-research/google-research/tree/master/automl_zero)] _(Mar 2020)_  
+Using AutomML to discover Machine Learning algorithms, it discovered gradient descent.
+
 **[Proving the Lottery Ticket Hypothesis: Pruning is All You Need](https://arxiv.org/pdf/2002.00585.pdf)** _(Feb 2020)_  
 Given an over parametrized neural network, you can find a smaller one pruning the neurons with same accuracy as a target network.
 

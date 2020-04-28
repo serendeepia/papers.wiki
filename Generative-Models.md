@@ -52,6 +52,9 @@ Generative adversarial network that also maximizes the mutual information betwee
 
 ## Image
 
+**[Adversarial Latent Autoencoders](https://arxiv.org/pdf/2004.04467.pdf)** [[code](https://github.com/podgorskiy/ALAE)] _(Apr 2020)_  
+Adversarial Latent Autoencoder (ALAE) which mixes an autoencoder and GAN to generate images.
+
 **[MSG-GAN: Multi-Scale Gradients for Generative Adversarial Networks](https://arxiv.org/pdf/1903.06048.pdf)** [[code](https://github.com/akanimax/msg-stylegan-tf)] _(Nov 2019)_  
 Skip connections between the generator and discriminator (as in the U-net) in order to transfer the gradients to all layers in the generator. It can generate big images and the progressive GANs.
 

@@ -1,3 +1,6 @@
+**[Training with Quantization Noise for Extreme Model Compression](https://arxiv.org/pdf/2004.07320.pdf)** [[code](https://github.com/pytorch/fairseq/tree/master/examples/quant_noise)] _(Apr 2020)_  
+Apply Quantization during training for random nodes of the network. It achieves a small model, a quantized model, with good performance as the model without any quantization.
+
 **[AutoML-Zero: Evolving Machine Learning Algorithms From Scratch](https://arxiv.org/pdf/2003.03384.pdf)** [[code](https://github.com/google-research/google-research/tree/master/automl_zero)] _(Mar 2020)_  
 Using AutomML to discover Machine Learning algorithms, it discovered gradient descent.
 

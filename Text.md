@@ -7,8 +7,8 @@ Tiny BERT. Master-student training to decrease the BERT model.
 **[Large Memory Layers with Product Keys](https://arxiv.org/pdf/1907.05242.pdf)** [[code](https://github.com/facebookresearch/XLM)] _(Jul 2019)_  
 A key-value memory layer that can scale to very large sizes while keeping exact search on the key space.
 
-**[Transformer-XL: Attentive Language Models Beyond a Fixed-Length Context](https://arxiv.org/pdf/1901.02860)** [[code](https://github.com/kimiyoung/transformer-xl)] _(Jun 2019)_  
-Transformers without fixed length restriction
+**[Transformer-XL: Attentive Language Models Beyond a Fixed-Length Context](https://arxiv.org/pdf/1901.02860.pdf)** [[code](https://github.com/kimiyoung/transformer-xl)] _(Jun 2019)_  
+Transformer architecture which adds recurrence to avoid the limitations of the context size. It uses the previous context in a recurrent way.
 
 **[Language Models are Unsupervised Multitask Learners](https://d4mucfpksywv.cloudfront.net/better-language-models/language_models_are_unsupervised_multitask_learners.pdf)** [[code](https://github.com/openai/gpt-2)] _(Feb 2019)_  
 GPT-2 model of open AI for text

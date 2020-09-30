@@ -52,6 +52,9 @@ Generative adversarial network that also maximizes the mutual information betwee
 
 ## Image
 
+**[GANSpace: Discovering Interpretable GAN Controls](https://arxiv.org/pdf/2004.02546)** [[code](https://github.com/harskish/ganspace)] _(Apr 2020)_  
+Indentifies PCA components in latent spaces to modify features in the generated images.
+
 **[Adversarial Latent Autoencoders](https://arxiv.org/pdf/2004.04467.pdf)** [[code](https://github.com/podgorskiy/ALAE)] _(Apr 2020)_  
 Adversarial Latent Autoencoder (ALAE) which mixes an autoencoder and GAN to generate images.
 

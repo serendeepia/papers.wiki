@@ -1,3 +1,6 @@
+**[DetectoRS: Detecting Objects with Recursive Feature Pyramid and Switchable Atrous Convolution](https://arxiv.org/pdf/2006.02334.pdf)** [[code](https://github.com/joe-siyuan-qiao/DetectoRS)] _(Jun 2020)_  
+Object detection combining macro features (Recursive Feature Pyramid) with micro features (Switchable Atrous Convolution).
+
 **[Image Segmentation Using Deep Learning: A Survey](https://arxiv.org/pdf/2001.05566.pdf)** _(Jan 2020)_  
 Survey of image segmentation.
 

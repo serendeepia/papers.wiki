@@ -67,6 +67,9 @@ Skip connections between the generator and discriminator (as in the U-net) in or
 **[SinGAN: Learning a Generative Model from a Single Natural Image](https://arxiv.org/pdf/1905.01164.pdf)** _(Sep 2019)_  
 Create new images with a cascade of GANs, from lower resolution to higher. The image is improved in each GAN. Can be use paint to image, editing, superresolution, ...
 
+**[HoloGAN: Unsupervised learning of 3D representations from natural images](https://arxiv.org/pdf/1904.01326)** [[code](https://github.com/thunguyenphuoc/HoloGAN)] _(Apr 2019)_  
+3D generation based on unlabeled 2D images with explicit control over the pose of the generated objects. It includes rotation and projection modules in the generator to achieve the results.
+
 **[SC-FEGAN: Face Editing Generative Adversarial Network with User’s Sketch and Color](https://arxiv.org/pdf/1902.06838.pdf)** [[code](https://github.com/run-youngjoo/SC-FEGAN)] _(Feb 2019)_  
 Uses image restoration based on sketches to change details of faces.
 

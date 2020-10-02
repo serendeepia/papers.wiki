@@ -11,7 +11,10 @@ Similar to the variational autoencoders but the distribution of the latent space
 
 ## GANs Generative Adversarial Networks (basic research domain independent)
 
-**[Detecting GAN Generated Errors](https://arxiv.org/pdf/1912.00527.pdf)** _(Dec 2010)_  
+**[MSG-GAN: Multi-Scale Gradients for Generative Adversarial Networks](https://arxiv.org/pdf/1903.06048)** [[code](https://github.com/akanimax/msg-stylegan-tf)] _(Jun 2020)_  
+Flow of gradients from the discriminator to the generator at multiple scales.
+
+**[Detecting GAN Generated Errors](https://arxiv.org/pdf/1912.00527.pdf)** _(Dec 2019)_  
 New network which discriminates each element (pixel) as real of fake.
 
 **[Improved Precision and Recall Metric for Assessing Generative Models](https://arxiv.org/pdf/1904.06991.pdf)** _(Apr 2019)_  

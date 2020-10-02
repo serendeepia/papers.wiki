@@ -13,6 +13,9 @@ A method to get a sparse network efficiently by dropping and growing connection,
 **[Deep Verifier Networks: Verification of Deep Discriminative Models with Deep Generative Models](https://arxiv.org/pdf/1911.07421.pdf)** _(Nov 2019)_  
 Enhance the performance of anomaly detection by verifying predictions of deep discriminative models using deep generative models. Deep Verifier Networks (DVN) which is based on conditional variational auto-encoders with disentanglement constraints.
 
+**[Ranked List Loss for Deep Metric Learning](https://arxiv.org/pdf/1903.03238.pdf)** [[code](https://github.com/XinshaoAmosWang/Ranked-List-Loss-for-DML)] _(Mar 2019)_  
+Similar to triplet loss but using list of elements instead of 2 elements and an anchor.
+
 **[A Deep Neural Network for Unsupervised Anomaly Detection and Diagnosis in Multivariate Time Series Data](https://arxiv.org/pdf/1811.08055.pdf)** _(Nov 2018)_  
 A correlation matrix is created with a period of different signals and this matrix is used in an autoencoder with recurrent networks and convolutions. Differences with the decoded matrix detect the anomalies.
 

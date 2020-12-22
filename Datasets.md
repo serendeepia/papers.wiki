@@ -30,6 +30,9 @@ psycholgy](https://journals.plos.org/plosone/article/file?type=supplementary&id=
 
 ## Images
 
+**[MAAD-Face: A Massively Annotated Attribute Dataset for Face Images](https://github.com/pterhoer/maad-face)** _(Dec 2020)_  
+Face dataset with 123.9M attribute annotations from 47 soft-biometric attributes.
+
 **[WiderPerson](http://www.cbsr.ia.ac.cn/users/sfzhang/WiderPerson/)** _(Oct 2019)_  
 A Diverse Dataset for Dense Pedestrian Detection in the Wild. 13,382 images and label about 400K annotations with various kinds of occlusions
 
@@ -115,6 +118,9 @@ sentiment labels for 215,154 phrases in the parse trees of 11,855 sentences
 Translation of millions of sentences of 21 European languages.
 
 ## Audio
+
+**[XLSR, speech to vec](https://github.com/pytorch/fairseq/tree/master/examples/wav2vec)** _(Dec 2020)_  
+MLS: Multilingual LibriSpeech (8 languages, 50.7k hours), CommonVoice (36 languages, 3.6k hours), Babel (17 languages, 1.7k hours
 
 **[ToyADMOS](https://github.com/YumaKoizumi/ToyADMOS-dataset)** _(Aug 2019)_  
 540 hours of normal machine operating sounds and over 12,000 samples of anomalous sounds collected with four microphones at a 48kHz sampling rate
